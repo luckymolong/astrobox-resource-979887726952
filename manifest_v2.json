@@ -2,14 +2,14 @@
   "item": {
     "id": "979887726952",
     "restype": "watchface",
-    "name": "特莉波卡（动态）",
-    "description": "游戏《犹格索托斯的庭院》中，女主角特莉波卡的动态表盘\n别看第一次做，屎一点比较正常，懒得优化了。有精力的话可以游玩一下手环版的游戏,求求了QAQ.",
+    "name": "特莉波卡冬日（动态）",
+    "description": "游戏《犹格索托斯的庭院》中，女主角特莉波卡冬日的动态表盘\n别看第一次做，屎一点比较正常，懒得优化了。有精力的话可以游玩一下手环版的游戏,求求了QAQ.",
     "preview": [
       "media/f7735de78567e140fd447fd1f42097be.png",
-      "media/特莉波卡_原视频第一帧_1920x1080.webp"
+      "media/冬日小死神_原视频第一帧_3840x2160.webp"
     ],
     "icon": "media/icon.png",
-    "cover": "media/头图_特莉波卡_1200x800.png",
+    "cover": "media/头图_冬日小死神_1200x800.png",
     "author": [
       {
         "name": "Lucky9077",
@@ -25,16 +25,20 @@
     }
   ],
   "downloads": {
-    "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/特莉波卡1-V3-202612131341.bin",
-      "versionCode": 65536
-    },
     "xmb9p": {
       "version": "1.0.0",
-      "file_name": "downloads/特莉波卡1-V3-202612131341.bin",
+      "file_name": "downloads/特莉波卡1-V2-202612131223.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/特莉波卡1-V2-202612131223.bin",
       "versionCode": 65536
     }
   },
-  "ext": {}
+  "ext": {
+    "wallpaperGenerator": {
+      "configUrl": "https://raw.githubusercontent.com/luckymolong/astrobox-resource-979887726952/main/wallpaper/wallpaper.json"
+    }
+  }
 }
