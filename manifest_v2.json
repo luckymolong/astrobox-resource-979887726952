@@ -9,7 +9,7 @@
       "media/特莉波卡_原视频第一帧_1920x1080.webp"
     ],
     "icon": "media/icon.png",
-    "cover": "media/特莉波卡_封面_3比2_带字.webp",
+    "cover": "media/头图_特莉波卡_1200x800.png",
     "author": [
       {
         "name": "Lucky9077",
@@ -36,9 +36,5 @@
       "versionCode": 65536
     }
   },
-  "ext": {
-    "wallpaperGenerator": {
-      "configUrl": "https://raw.githubusercontent.com/luckymolong/astrobox-resource-979887726952/main/wallpaper/wallpaper.json"
-    }
-  }
+  "ext": {}
 }
